@@ -41,45 +41,138 @@ st.set_page_config(
 st.markdown(
     f"""
     <style>
-        .stApp {{
-            background-color: {OFF_WHITE};
-            color: {CHARCOAL};
-            font-family: "Georgia", "Times New Roman", serif;
-        }}
-        section[data-testid="stSidebar"] {{
-            background-color: #F3F1EC;
-            border-right: 1px solid #E5E1D8;
-        }}
-        .brand-banner {{
-            background-color: {CHARCOAL};
-            color: {OFF_WHITE};
-            padding: 12px 18px;
-            border-radius: 4px;
-            font-family: system-ui, -apple-system, sans-serif;
-            font-size: 0.9rem;
-            letter-spacing: 0.01em;
-            margin-bottom: 14px;
-        }}
-        .protection-note {{
-            border-left: 3px solid {MUTED_GOLD};
-            background-color: {SURFACE};
-            padding: 10px 14px;
-            font-family: system-ui, -apple-system, sans-serif;
-            font-size: 0.88rem;
-            color: {CHARCOAL};
-            margin-top: 8px;
-            margin-bottom: 16px;
-        }}
-        .kpi-label {{
-            font-family: system-ui, -apple-system, sans-serif;
-            font-size: 0.78rem;
-            text-transform: uppercase;
-            letter-spacing: 0.06em;
-            color: {SLATE};
-        }}
-        div[data-testid="stDataFrame"] {{
-            font-family: system-ui, -apple-system, sans-serif;
-        }}
+        /* Metric labels: make them readable slate, not faint grey */
+    [data-testid="stMetricLabel"],
+    [data-testid="stMetricLabel"] *,
+    [data-testid="stMetricLabel"] p {{
+        color: {SLATE} !important;
+        opacity: 1 !important;
+    }}
+
+    [data-testid="stMetricValue"],
+    [data-testid="stMetricValue"] * {{
+        color: {CHARCOAL} !important;
+    }}
+
+    /* Tabs: readable inactive tabs, charcoal active tab */
+    button[data-baseweb="tab"] p,
+    button[data-baseweb="tab"] div {{
+        color: {SLATE} !important;
+        opacity: 1 !important;
+    }}
+
+    button[data-baseweb="tab"][aria-selected="true"] p {{
+        color: {CHARCOAL} !important;
+        font-weight: 600;
+    }}
+
+    /* Selectbox / multiselect: light surfaces, charcoal text */
+    div[data-baseweb="select"] > div {{
+        background-color: {SURFACE} !important;
+        color: {CHARCOAL} !important;
+        border-color: {STONE} !important;
+    }}
+
+    div[data-baseweb="select"] span,
+    div[data-baseweb="select"] input {{
+        color: {CHARCOAL} !important;
+    }}
+
+    /* Multiselect pills: muted gold or charcoal instead of Streamlit red */
+    span[data-baseweb="tag"] {{
+        background-color: {CHARCOAL} !important;
+        color: {OFF_WHITE} !important;
+    }}
+
+    span[data-baseweb="tag"] span {{
+        color: {OFF_WHITE} !important;
+    }}
+
+    /* Dataframe / table container light border */
+    [data-testid="stDataFrame"] {{
+        border: 1px solid {STONE};
+        border-radius: 6px;
+    }}
+    @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500&display=swap');
+
+    /* Main canvas */
+    .stApp, [data-testid="stAppViewContainer"] {{
+        background-color: {OFF_WHITE};
+        color: {CHARCOAL};
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    }}
+
+    /* Remove the dark default top bar */
+    header[data-testid="stHeader"] {{
+        background-color: {OFF_WHITE};
+    }}
+
+    /* Serif headings */
+    h1, h2, h3 {{
+        font-family: 'Cormorant Garamond', Georgia, serif !important;
+        color: {CHARCOAL} !important;
+        letter-spacing: 0.02em;
+    }}
+
+    /* Sidebar */
+    section[data-testid="stSidebar"] {{
+        background-color: #F2EFEA;
+        border-right: 1px solid {STONE};
+    }}
+
+    section[data-testid="stSidebar"] label,
+    section[data-testid="stSidebar"] p,
+    section[data-testid="stSidebar"] span {{
+        color: {CHARCOAL} !important;
+    }}
+
+    /* Metric cards: force readable text */
+    div[data-testid="stMetric"] {{
+        background-color: {SURFACE};
+        border: 1px solid {STONE};
+        border-radius: 6px;
+        padding: 0.75rem 1rem;
+    }}
+
+    div[data-testid="stMetricLabel"],
+    div[data-testid="stMetricLabel"] * {{
+        color: {SLATE} !important;
+    }}
+
+    div[data-testid="stMetricValue"],
+    div[data-testid="stMetricValue"] * {{
+        color: {CHARCOAL} !important;
+    }}
+
+    /* Tabs */
+    button[data-baseweb="tab"] p {{
+        color: {SLATE} !important;
+    }}
+
+    button[data-baseweb="tab"][aria-selected="true"] p {{
+        color: {CHARCOAL} !important;
+        font-weight: 600;
+    }}
+
+    /* Multiselect pills */
+    span[data-baseweb="tag"] {{
+        background-color: {CHARCOAL} !important;
+        color: {OFF_WHITE} !important;
+    }}
+
+    /* Buttons */
+    .stButton > button {{
+        background-color: {CHARCOAL};
+        color: {OFF_WHITE};
+        border: 1px solid {CHARCOAL};
+        border-radius: 4px;
+    }}
+
+    .stButton > button:hover {{
+        background-color: {MUTED_GOLD};
+        border-color: {MUTED_GOLD};
+        color: {OFF_WHITE};
+    }}
     </style>
     """,
     unsafe_allow_html=True,
