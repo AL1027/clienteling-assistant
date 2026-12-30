@@ -1,4 +1,5 @@
 # Luxury Clienteling Assistant
+https://clienteling-assistant-fl3ozetssutsse4be8wkdf.streamlit.app/
 
 An explainable, advisor-facing CRM and clienteling tool built on the public UCI **Online Retail II** proxy dataset with clearly labelled simulated (`sim_*`) client attributes.
 
@@ -124,12 +125,3 @@ Place screenshots from the Streamlit app in `docs/assets/` and reference them he
   - Add customer lifetime value (BG/NBD + Gamma-Gamma) on a calibration/holdout split.
 
 ---
-
-## 7. How to Run
-
-### Setup
-```bash
-python -m venv .venv
-# Windows PowerShell:
-.venv\Scripts\Activate.ps1
-pip install -r requirements.txt
