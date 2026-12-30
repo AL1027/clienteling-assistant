@@ -1,0 +1,6 @@
+segment,size,client_share_pct,revenue_share_pct,avg_recency,med_recency,avg_frequency,med_frequency,avg_monetary,med_monetary,avg_order_value,avg_tenure
+Top clients,473,8.08,55.97,22.36,9.0,32.23,23.0,20185.4,9684.67,734.06,644.6
+Lapsing clients,1343,22.95,10.9,289.98,267.0,3.86,3.0,1385.07,1064.77,450.54,263.12
+Loyal regulars,1294,22.11,26.35,46.73,32.0,8.82,8.0,3473.74,2779.95,456.21,509.57
+New and promising,1136,19.41,4.31,34.19,30.0,2.41,2.0,646.52,571.02,301.51,204.28
+Dormant,1606,27.44,2.47,420.52,418.0,1.25,1.0,262.27,233.24,225.85,32.76

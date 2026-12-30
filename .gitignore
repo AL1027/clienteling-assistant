@@ -1,0 +1,23 @@
+﻿# Virtual environment
+.venv/
+venv/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.class
+
+# Pytest
+.pytest_cache/
+
+# Raw data (never commit)
+data/raw/
+
+# Env / secrets
+.env
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,8 @@
+Step,Rows Removed,% of Raw Rows,Revenue Value (GBP),Rows Remaining,Note
+0. Raw combined dataset (both sheets),0,0.0,19287250.57,1067371,Year 2009-2010 + Year 2010-2011
+1. Exact duplicate rows,34335,3.22,431716.87,1033036,Keep first occurrence
+2. Missing Customer ID,235151,22.03,2565542.41,797885,13.30% of raw net revenue
+3. Cancellations ('C' invoices / qty < 0),18390,1.72,-1084812.98,779495,Excluded & logged per rule
+4. Non-product rows (postage/fees/adjustments),3512,0.33,316288.25,775983,"Postage, manual, bank charges, etc."
+5. Non-positive price/qty or invalid date,60,0.01,0.0,775923,Free/error lines removed
+FINAL. Clean purchase rows,291448,27.31,17058516.02,775923,"5,852 unique clients"
