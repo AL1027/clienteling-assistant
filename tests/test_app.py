@@ -25,3 +25,13 @@ def test_streamlit_app_smoke() -> None:
     assert len(at.dataframe) >= 1
     call_list_df = at.dataframe[0].value
     assert len(call_list_df) <= 15
+
+
+def test_call_list_renders_as_cards_with_at_most_15() -> None:
+    at = AppTest.from_file(str(APP_PATH), default_timeout=30)
+    at.run()
+    assert not at.exception, f"App raised exception: {at.exception}"
+
+    # Call-list cards carry a rank bubble; the client-detail card does not.
+    ranked_cards = sum(m.value.count('<div class="rank">') for m in at.markdown)
+    assert 1 <= ranked_cards <= 15
