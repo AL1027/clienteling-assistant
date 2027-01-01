@@ -12,8 +12,8 @@ from pathlib import Path
 import streamlit as st
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import data  # noqa: E402
-import ui  # noqa: E402
+import cl_data as data  # noqa: E402
+import cl_ui as ui  # noqa: E402
 
 DEMO_NOTE = (
     "Demo built on a public retail dataset (UCI Online Retail II) with simulated client attributes. "

@@ -6,8 +6,8 @@ import pandas as pd
 import plotly.graph_objects as go
 import streamlit as st
 
-import data
-import ui
+import cl_data as data
+import cl_ui as ui
 
 actions = data.load_actions()
 advisor = data.selected_advisor()

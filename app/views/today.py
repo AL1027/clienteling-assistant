@@ -5,8 +5,8 @@ from __future__ import annotations
 import pandas as pd
 import streamlit as st
 
-import data
-import ui
+import cl_data as data
+import cl_ui as ui
 
 advisor = data.selected_advisor()
 advisor_df = data.advisor_frame()

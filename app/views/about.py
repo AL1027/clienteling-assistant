@@ -6,8 +6,8 @@ import sys
 
 import streamlit as st
 
-import data
-import ui
+import cl_data as data
+import cl_ui as ui
 
 ui.page_head(
     "How it works",
